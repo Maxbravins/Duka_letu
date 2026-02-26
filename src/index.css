@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.heading {
+  background-color: maroon;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  color: white;
+  margin: 0 2px;
+  border-radius: 10px;
+  letter-spacing: 1px;
+}
+
+.navlink {
+  background-color: lightgray;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 20px;
+  padding: 5px 16px;
+  border-radius: 5px;
+}
